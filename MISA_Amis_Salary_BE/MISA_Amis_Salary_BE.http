@@ -1,0 +1,6 @@
+@MISA_Amis_Salary_BE_HostAddress = http://localhost:5180
+
+GET {{MISA_Amis_Salary_BE_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
